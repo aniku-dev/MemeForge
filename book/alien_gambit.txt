@@ -1,0 +1,5 @@
+# Weight | coordinate moves from the normal starting position | description
+# Both popular 3.Nd2 and 3.Nc3 move orders reach the Alien Gambit.
+30 | e2e4 c7c6 d2d4 d7d5 b1d2 d5e4 d2e4 g8f6 e4g5 h7h6 g5f7 e8f7 g1f3 c8f5 f3e5 f7g8 f1c4 e7e6 g2g4 | Alien Gambit - 3.Nd2 main line
+20 | e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 g8f6 e4g5 h7h6 g5f7 e8f7 g1f3 c8f5 f3e5 f7g8 f1c4 e7e6 g2g4 | Alien Gambit - 3.Nc3 move order
+12 | e2e4 c7c6 d2d4 d7d5 b1d2 d5e4 d2e4 g8f6 e4g5 h7h6 g5f7 e8f7 g1f3 c8g4 f3e5 f7g8 | Alien Gambit - ...Bg4 branch

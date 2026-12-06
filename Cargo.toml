@@ -1,0 +1,53 @@
+[package]
+name = "inanis"
+version = "1.6.0"
+authors = [ "Pawel Osikowski" ]
+repository = "https://github.com/Tearth/Inanis"
+license = "GPL-3.0"
+edition = "2021"
+description = "MemeForge: a Rust UCI chess engine with an editable meme-opening book"
+autobins = false
+
+[[bin]]
+name = "memeforge"
+path = "src/bin/inanis.rs"
+
+[lib]
+doctest = false
+
+[features]
+dev = []
+syzygy = [ "dep:bindgen", "dep:cc" ]
+
+[dependencies]
+common = { path = "./common/" }
+
+[build-dependencies]
+common = { path = "./common/" }
+cc = { version = "1.0.103", optional = true }
+bindgen = { version = "0.69.4", optional = true }
+
+[dev-dependencies]
+criterion = { version = "0.3.6", features = [ "html_reports" ] }
+
+[profile.release]
+panic = "abort"
+lto = true
+strip = true
+codegen-units = 1
+
+[[bench]]
+name = "evaluation_benchmark"
+harness = false
+
+[[bench]]
+name = "fen_benchmark"
+harness = false
+
+[[bench]]
+name = "perft_benchmark"
+harness = false
+
+[[bench]]
+name = "see_benchmark"
+harness = false

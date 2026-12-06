@@ -1,0 +1,14 @@
+# Karpov-style Black repertoire: sound, compact structures with active counterplay.
+# Lines are coordinate UCI moves from the normal starting position.
+18 | e2e4 c7c6 d2d4 d7d5 e4e5 c8f5 | Karpov Black - Caro-Kann Advance
+16 | e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 c8f5 | Karpov Black - Caro-Kann Classical
+12 | e2e4 c7c6 d2d4 d7d5 e4d5 c6d5 | Karpov Black - Caro-Kann Exchange
+10 | e2e4 c7c6 d2d4 d7d5 b1d2 d5e4 d2e4 c8f5 | Karpov Black - Caro-Kann Two Knights
+14 | e2e4 c7c6 d2d4 d7d5 e4e5 c6c5 | Karpov Black - Caro-Kann Advance counterstrike
+18 | d2d4 g8f6 c2c4 e7e6 b1c3 f8b4 | Karpov Black - Nimzo-Indian
+12 | d2d4 g8f6 c2c4 e7e6 b1c3 f8b4 e2e3 e8g8 | Karpov Black - Nimzo-Indian Rubinstein
+16 | d2d4 g8f6 c2c4 e7e6 g1f3 d7d5 b1c3 f8e7 c1f4 e8g8 e2e3 c7c5 | Karpov Black - Queen's Gambit Declined
+14 | d2d4 g8f6 c2c4 e7e6 g1f3 b7b6 | Karpov Black - Queen's Indian
+12 | d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 g1f3 f8e7 | Karpov Black - Orthodox Queen's Gambit
+10 | d2d4 g8f6 c2c4 g7g6 b1c3 f8g7 e2e4 d7d6 g1f3 e8g8 f1e2 e7e5 e1g1 b8c6 | Karpov Black - King's Indian counterattack
+14 | d2d4 g8f6 g1f3 d7d5 c2c4 e7e6 b1c3 f8e7 | Karpov Black - Queen's Gambit Declined, Nf3 move order

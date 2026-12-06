@@ -1,0 +1,9 @@
+# Weight | coordinate moves from the normal starting position | description
+# These lines give Black sharp or offbeat defenses, depending on White's opening.
+20 | e2e4 e7e5 g1f3 f7f5 | Latvian Gambit
+18 | e2e4 e7e5 g1f3 d7d5 | Elephant Gambit
+18 | d2d4 e7e5 d4e5 b8c6 g1f3 d8e7 | Englund Gambit
+16 | e2e4 e7e5 g1f3 g8f6 f3e5 b8c6 e5c6 d7c6 | Stafford Gambit
+15 | d2d4 g8f6 c2c4 e7e5 d4e5 f6g4 | Budapest Gambit
+12 | d2d4 d7d5 c2c4 e7e5 d4e5 d5d4 | Albin Countergambit
+10 | e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 d7d5 e4d5 f6d5 g5f7 e8f7 d1f3 | Fried Liver Attack

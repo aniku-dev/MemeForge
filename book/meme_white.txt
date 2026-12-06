@@ -1,0 +1,16 @@
+# Weight | coordinate moves from the normal starting position | description
+# Gambits and deliberately strange first-move systems for White.
+18 | e2e4 e7e5 e1e2 | Bongcloud Attack
+9 | g2g4 d7d5 f1g2 | Grob Opening
+5 | a2a4 e7e5 h2h4 | Ware Opening
+4 | b1a3 d7d5 a3c4 | Sodium Attack
+3 | f2f3 e7e5 e1f2 | Barnes Opening - King walk
+14 | e2e4 e7e5 f2f4 e5f4 g1f3 g7g5 | King's Gambit Accepted
+9 | e2e4 e7e5 b1c3 b8c6 f2f4 | Vienna Gambit
+8 | g1f3 d7d5 e2e4 d5e4 f3g5 | Tennison Gambit
+8 | e2e4 e7e5 d2d4 e5d4 c2c3 d4c3 b1c3 | Danish Gambit
+# Optional, materially risky against accurate defense; uncomment to use the Halloween Gambit.
+# 8 | e2e4 e7e5 g1f3 b8c6 b1c3 g8f6 f3e5 | Halloween Gambit
+8 | e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 c4f7 e8f7 | Jerome Gambit
+10 | d2d4 d7d5 c2c4 e7e5 d4e5 d5d4 b1c3 | Albin Countergambit Accepted
+8 | d2d4 d7d5 e2e4 d5e4 b1c3 g8f6 f2f3 | Blackmar-Diemer Gambit
